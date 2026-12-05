@@ -17,6 +17,6 @@
     "express-jwt": "^8.5.1",
     "express-rate-limit": "^8.7.4",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.12.1"
+    "mongoose": "^9.12.2"
   }
 }
